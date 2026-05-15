@@ -45,7 +45,8 @@ body {
   right: 0;
   bottom: 0;
   z-index: 0;
-  background-image: url('/assets/三孔景区AI宣传图封面生成(2).png');
+  /* background-image: url('/assets/三孔景区AI宣传图封面生成(2).png'); */
+    background-image: url('/assets/home-bg.png');
   background-size: cover;
   background-position: center top;
   background-repeat: no-repeat;
